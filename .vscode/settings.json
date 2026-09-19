@@ -1,0 +1,5 @@
+{
+    "python.defaultInterpreterPath": "/home/USER/miniconda3/envs/mcppo/bin/python",
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "files.autoSave": "afterDelay"
+}
