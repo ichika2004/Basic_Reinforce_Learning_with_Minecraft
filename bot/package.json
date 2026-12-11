@@ -1,0 +1,22 @@
+{
+  "name": "bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "minecraft-data": "^3.116.0",
+    "mineflayer": "^4.39.0",
+    "prismarine-physics": "1.0.4",
+    "prismarine-viewer": "^1.22.0",
+    "puppeteer": "^24.43.1",
+    "vec3": "0.1.10",
+    "ws": "^8.21.3"
+  }
+}
